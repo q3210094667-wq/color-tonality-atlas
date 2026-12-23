@@ -3,7 +3,9 @@
 import os, re, json, sys
 import pymupdf
 
-BOOK = r'C:\Users\Administrator\Doubao\chats\2026-12-20\new-chat-2\一梯队_布光镜头色彩\影片片单'
+HERE = os.path.dirname(os.path.abspath(__file__))
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 DATA = os.path.join(BOOK, '00_数据')
 PDF = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BOOK, '画册_影片片单.pdf')
 

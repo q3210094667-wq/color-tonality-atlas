@@ -17,20 +17,21 @@ Finished PDFs and editable docx live in [Releases](../../releases); this reposit
 
 ## Layout
 
+Each volume keeps the original book's folder shape (`00_数据` data / `03_图版` plates) so the typesetter's paths work unmodified on a fresh clone:
+
 ```
-data/color/        Color volume sources: entries, swatches (768 values), 13 commentary sets, prompts, pagemap
-data/film/         Film volume sources: 13 group datasets, group intros, frame ledger, pagemap
-frames/            128 opening frames of the film volume (17:5.4 banners, used directly by the typesetter)
-plates/            Covers for both volumes: A4 / 2:3 / 1:1
-scripts/           Typesetting, pagination, bookmarks, covers, frame cropping
-docs/              Plate criteria
+books/color/00_数据/   Color volume: entries (128 rows), swatches (768 values), 13 commentary sets, plate recipes, pagemap
+books/color/03_图版/   Color volume covers (A4 / 2:3 / 1:1), plate criteria
+books/film/00_数据/    Film volume: 13 group datasets, group intros, frame ledger, pagemap, 128 opening frames (画面/)
+books/film/03_图版/    Film volume covers (A4 / 2:3)
+scripts/               Typesetting, pagination, bookmarks, covers, frame cropping
 ```
 
 ## Data
 
 - **Entries**: 128, in 13 groups. Group ranges are defined in `GROUPS` inside `scripts/typeset-film.py` (palette structure 001–012, tone 013–020, color temperature and white balance 021–028, grading 029–044, classic palettes 045–058, season and hour 059–066, color psychology 067–076, special treatments 077–084, color theory 085–096, regional color 097–104, period color 105–112, proportion and templates 113–120, skin and reproduction 121–128).
-- **Swatches**: 128 entries × 6 colors = 768 real values (`data/color/swatches.tsv`). The cover wall and the in-page swatch bars draw from the same file — no decorative colors invented for the cover.
-- **Frames**: 128 frames from the films themselves, all cropped to 3.15:1 banners; effective print resolution 118–284 dpi. Every source URL is recorded in `data/film/frame-index.json`.
+- **Swatches**: 128 entries × 6 colors = 768 real values (`books/color/00_数据/色卡.tsv`). The cover wall and the in-page swatch bars draw from the same file — no decorative colors invented for the cover.
+- **Frames**: 128 frames from the films themselves, all cropped to 3.15:1 banners; effective print resolution 118–284 dpi. Every source URL is recorded in `books/film/00_数据/画面_清单.json`.
 - **Pagemaps**: built by reading back the rendered PDF (`pagemap-*.py`). Two build passes close the loop with zero drift; bookmarks are attached from that map.
 
 ## Typography
@@ -51,21 +52,29 @@ No generative model is used: the wall *is* the book's data, and a reader can che
 
 ## Building
 
-Windows + Python 3 (python-docx, Pillow, PyMuPDF) + LibreOffice; Noto Serif/Sans CJK and LXGW WenKai fonts required.
+Python 3 (python-docx, Pillow, PyMuPDF) + LibreOffice; Noto Serif/Sans CJK and LXGW WenKai fonts required. If the fonts live somewhere non-standard, point `CTA_FONT_DIR` at them.
+
+No script hardcodes a local path: they read `books/color` and `books/film` inside the repo by default, and can be redirected with `CTA_BOOK` (single-volume scripts) or `CTA_BOOK_COLOR` / `CTA_BOOK_FILM` (cover script).
 
 ```bash
-python scripts/typeset-color.py            # writes 色彩与影调.docx
-soffice --headless --convert-to pdf --outdir out 色彩与影调.docx
-python scripts/pagemap-color.py out/色彩与影调.pdf   # reads pages back → data/color/pagemap.json
-python scripts/bookmarks-color.py          # attaches bookmarks
+python scripts/typeset-color.py           # → books/color/画册_色彩与影调.docx
+soffice --headless --convert-to pdf --outdir out books/color/画册_色彩与影调.docx
+python scripts/pagemap-color.py out/画册_色彩与影调.pdf   # reads pages back → books/color/00_数据/页码.json
+python scripts/bookmarks-color.py         # attaches bookmarks from the pagemap
 ```
 
-The film volume follows the same sequence with `film` in place of `color`. Paths inside the scripts point at the original build machine — adjust the `BOOK` constant to reproduce. The two passes are deliberate: the first produces page numbers, the second bakes them into the table of contents.
+The film volume follows the same sequence with `film` in place of `color`. The two passes are deliberate: the first produces page numbers, the second bakes them into the table of contents.
+
+What each volume needs to be rebuilt, stated plainly:
+
+- **The film volume rebuilds from this repository alone.** All 128 frames are committed; `scripts/frame-index.py` reports 128/128 present, 0 outstanding.
+- **The color volume's interior plates are not committed** (generated images, large), but their recipes are complete: `books/color/00_数据/提示词与参数.tsv` gives prompt, seed, mode, denoise, cfg and output size per entry. Generate `03_图版/书的图/<no>.jpg` and `03_图版/色条/<no>.png` from those recipes, and the typesetter runs.
+- Pagination and bookmarks need a rendered PDF: take `ct-v1.0-A4.pdf` / `fl-v1.0-A4.pdf` from [Releases](../../releases), drop them into the matching `books/*/` folder, then run `pagemap-*.py` and `bookmarks-*.py`.
 
 ## Copyright and third-party material
 
 - The **text, arrangement, swatches and cover design** are written and compiled by the editorial group and licensed CC BY-NC-SA 4.0.
-- The 128 images in `frames/` are **frame captures from motion pictures**; copyright remains with the respective rights holders. They are used here for study, criticism and color analysis only, are **not covered by this repository's license**, and may not be used commercially or redistributed. Public distribution or print publication requires clearance from the rights holders.
+- The 128 images in `books/film/00_数据/画面/` are **frame captures from motion pictures**; copyright remains with the respective rights holders. They are used here for study, criticism and color analysis only, are **not covered by this repository's license**, and may not be used commercially or redistributed. Public distribution or print publication requires clearance from the rights holders.
 - Titles, directors and years are factual information and are not subject to copyright.
 
 ## License

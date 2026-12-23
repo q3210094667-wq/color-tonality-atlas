@@ -27,7 +27,8 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.join(os.path.dirname(HERE), '色彩与影调')
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'color')
 DATA = os.path.join(BOOK, '00_数据')
 IMG = os.path.join(BOOK, '03_图版', '书的图')
 OUT = os.path.join(BOOK, '画册_色彩与影调.docx')

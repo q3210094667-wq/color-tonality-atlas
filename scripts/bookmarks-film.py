@@ -7,7 +7,8 @@ import glob, io, json, os
 import pymupdf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.dirname(HERE)
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 PDF = os.path.join(BOOK, '画册_影片片单.pdf')
 PAGEMAP = os.path.join(BOOK, '00_数据', '页码.json')
 DATA = os.path.join(BOOK, '00_数据')

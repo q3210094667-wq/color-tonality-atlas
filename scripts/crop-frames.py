@@ -9,7 +9,8 @@ import io, os, sys
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.dirname(HERE)
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 BASE = os.path.join(BOOK, '00_数据', '画面')
 SRC = os.path.join(BASE, '_src')
 R = 17 / 5.4

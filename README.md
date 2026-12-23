@@ -17,20 +17,21 @@
 
 ## 目录结构
 
+两册各自保持原书的目录结构（`00_数据` / `03_图版`），这样排版脚本读路径不用改，克隆下来就能跑：
+
 ```
-data/color/        色彩册数据源：条目、色卡（768 色值）、13 组释文、提示词与参数、页码表
-data/film/         片单数据源：13 组影片数据、组导言、取图台账（frame-index）、页码表
-frames/            片单 128 张页首画面（17:5.4 横幅，排版直接引用）
-plates/            两册封面：A4 / 2:3 / 1:1
-scripts/           排版、分页、书签、封面、裁图脚本
-docs/              图版口径说明
+books/color/00_数据/   色彩册：条目（128 行）、色卡（768 色值）、13 组释文、出图配方与参数、页码表
+books/color/03_图版/   色彩册封面 A4 / 2:3 / 1:1、图版口径说明
+books/film/00_数据/    片单：13 组影片数据、组导言、取图台账、页码表、128 张页首画面（画面/）
+books/film/03_图版/    片单封面 A4 / 2:3
+scripts/               排版、分页、书签、封面、裁图脚本
 ```
 
 ## 数据口径
 
 - **条目**：128 条，13 组。组号定义见 `scripts/typeset-film.py` 的 `GROUPS`（配色结构 001–012、影调 013–020、色温与白平衡 021–028、电影调色 029–044、经典配色 045–058、季节与时间色 059–066、色彩心理 067–076、特殊色彩处理 077–084、色彩理论 085–096、地域色彩 097–104、年代色彩 105–112、配色比例与模板 113–120、肤色与还原 121–128）。
-- **色卡**：128 条 × 6 色 = 768 个真实色值（`data/color/swatches.tsv`）。封面色墙与内页色条同源，不是另调的装饰色。
-- **画面**：128 张正片帧，全部按 3.15:1 横幅居中裁切，等效印刷精度 118–284 dpi，来源逐条记在 `data/film/frame-index.json`。
+- **色卡**：128 条 × 6 色 = 768 个真实色值（`books/color/00_数据/色卡.tsv`）。封面色墙与内页色条同源，不是另调的装饰色。
+- **画面**：128 张正片帧，全部按 3.15:1 横幅居中裁切，等效印刷精度 118–284 dpi，来源逐条记在 `books/film/00_数据/画面_清单.json`。
 - **页码**：两册的页码表由 PDF 反查生成（`pagemap-*.py`），两遍闭环后零漂移，书签据此挂载。
 
 ## 版式规格
@@ -51,21 +52,29 @@ docs/              图版口径说明
 
 ## 构建
 
-环境：Windows + Python 3（python-docx、Pillow、PyMuPDF）+ LibreOffice。字体依赖 Noto Serif/Sans CJK 与霞鹜文楷。
+环境：Python 3（python-docx、Pillow、PyMuPDF）+ LibreOffice；字体依赖 Noto Serif/Sans CJK 与霞鹜文楷，字体不在系统默认位置时用 `CTA_FONT_DIR` 指向字体目录。
+
+脚本不带任何本机绝对路径：默认读仓库内 `books/color`、`books/film`，需要指到别处时用环境变量覆盖——单册脚本认 `CTA_BOOK`，封面脚本认 `CTA_BOOK_COLOR` / `CTA_BOOK_FILM`。
 
 ```bash
-python scripts/typeset-color.py            # 生成 色彩与影调.docx
-soffice --headless --convert-to pdf --outdir out 色彩与影调.docx
-python scripts/pagemap-color.py out/色彩与影调.pdf   # 反查页码 → data/color/pagemap.json
-python scripts/bookmarks-color.py          # 挂书签
+python scripts/typeset-color.py           # → books/color/画册_色彩与影调.docx
+soffice --headless --convert-to pdf --outdir out books/color/画册_色彩与影调.docx
+python scripts/pagemap-color.py out/画册_色彩与影调.pdf   # 反查页码 → books/color/00_数据/页码.json
+python scripts/bookmarks-color.py         # 按页码表挂书签
 ```
 
-片单同理，把 `color` 换成 `film`。脚本内的路径指向原构建机，复现时按需改 `BOOK` 常量；两遍构建是刻意的——第一遍产出页码，第二遍让目录页码落地。
+片单同理，把 `color` 换成 `film`。两遍构建是刻意的：第一遍产出页码，第二遍让目录页码落地。
+
+两册的重建条件不一样，如实写明：
+
+- **片单可以只靠本仓库重排**。128 张画面已入库，`scripts/frame-index.py` 跑出来是 128/128 到位、0 条待取。
+- **色彩册的内页图版不入库**（生成物、体积大），但配方是完整的：`books/color/00_数据/提示词与参数.tsv` 逐条给了 prompt、seed、mode、denoise、cfg、出图尺寸，按它在本机生成 `03_图版/书的图/<no>.jpg` 与 `03_图版/色条/<no>.png` 即可重排。
+- 分页与挂签两步需要成品 PDF：从 [Releases](../../releases) 取 `ct-v1.0-A4.pdf` / `fl-v1.0-A4.pdf` 放回对应 `books/*/` 目录，就能直接跑 `pagemap-*.py` 与 `bookmarks-*.py`。
 
 ## 版权与第三方素材
 
 - 本仓库的**文字、编排、色卡、封面设计**由本书编写组撰写与整理，按 CC BY-NC-SA 4.0 授权。
-- `frames/` 内 128 张画面为**影片正片截图**，著作权属于各原片方。此处仅作学习、评论与配色分析的引用，**不随本仓库授权**，不得商用、不得二次分发。公开传播或出版需取得片方授权。
+- `books/film/00_数据/画面/` 内 128 张画面为**影片正片截图**，著作权属于各原片方。此处仅作学习、评论与配色分析的引用，**不随本仓库授权**，不得商用、不得二次分发。公开传播或出版需取得片方授权。
 - 片名、导演、年份等事实性信息不受著作权保护。
 
 ## 许可

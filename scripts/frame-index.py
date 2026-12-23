@@ -8,7 +8,8 @@
 import glob, io, json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.dirname(HERE)
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 DATA = os.path.join(BOOK, '00_数据')
 FRAMES = os.path.join(DATA, '画面')
 OUT = os.path.join(DATA, '画面_清单.json')

@@ -2,6 +2,20 @@
 
 遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号用 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [未发布]
+
+仓库层整理。书稿内容未变，v1.0.0 的四个成品文件与 Release 附件逐字节相同。
+
+### 变更
+
+- 目录改为原书结构：`books/color`、`books/film`，各自内含 `00_数据` 与 `03_图版`。排版脚本克隆后即可按默认路径运行，不必再改常量。
+- 全部脚本去掉本机绝对路径：默认读仓库内目录，可用 `CTA_BOOK`（单册脚本）或 `CTA_BOOK_COLOR` / `CTA_BOOK_FILM`（封面脚本）覆盖；字体目录改用 `CTA_FONT_DIR`，不再假定 Windows。
+- README 补「两册重建条件」：片单可完全由仓库数据重排；色彩册内页图版需按 `提示词与参数.tsv` 的配方生成，分页与挂签需从 Releases 取回成品 PDF。
+
+### 修复
+
+- 修正 `scripts/pagemap-film.py` 里写死的绝对路径。
+- 删除 `books/color/00_数据/底图.tsv`：单行残留，只含 000 一条，内容与 `提示词与参数.tsv` 重复。
 ## [1.0.0] — 2026-12-23
 
 首个完整版本，两册同时定稿。

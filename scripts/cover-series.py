@@ -13,12 +13,13 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BOOK_C = os.path.join(ROOT, '色彩与影调')
-BOOK_F = os.path.join(ROOT, '影片片单')
+BOOK_C = os.environ.get('CTA_BOOK_COLOR') or os.path.join(ROOT, 'books', 'color')
+BOOK_F = os.environ.get('CTA_BOOK_FILM') or os.path.join(ROOT, 'books', 'film')
 DATA_C = os.path.join(BOOK_C, '00_数据')
 FRAMES = os.path.join(BOOK_F, '00_数据', '画面')
 
-FONTS = r'C:\Windows\Fonts'
+FONTS = os.environ.get('CTA_FONT_DIR') or (
+    r'C:\Windows\Fonts' if os.name == 'nt' else '/usr/share/fonts')
 SERIF_B = os.path.join(FONTS, 'NotoSerifCN-Bold.ttf')
 SERIF = os.path.join(FONTS, 'NotoSerifCN-Regular.ttf')
 SANS = os.path.join(FONTS, 'NotoSansCN-Regular.ttf')

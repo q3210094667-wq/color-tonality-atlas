@@ -20,7 +20,8 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.dirname(HERE)
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 DATA = os.path.join(BOOK, '00_数据')
 OUT = os.path.join(BOOK, '画册_影片片单.docx')
 PAGEMAP = os.path.join(DATA, '页码.json')

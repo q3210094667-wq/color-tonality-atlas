@@ -9,7 +9,8 @@ from docx.oxml.ns import qn
 from docx.shared import Cm
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.dirname(HERE)
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'film')
 spec = importlib.util.spec_from_file_location('bk', os.path.join(HERE, '排版_影片.py'))
 bk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(bk)

@@ -7,7 +7,8 @@ import io, json, os
 import pymupdf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOOK = os.path.join(os.path.dirname(HERE), '色彩与影调')
+BOOK = os.environ.get('CTA_BOOK') or os.path.join(
+    os.path.dirname(HERE), 'books', 'color')
 PDF = os.path.join(BOOK, '画册_色彩与影调.pdf')
 PAGEMAP = os.path.join(BOOK, '00_数据', '页码.json')
 ITEMS = os.path.join(BOOK, '00_数据', '条目.tsv')
