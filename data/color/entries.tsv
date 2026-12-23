@@ -1,0 +1,128 @@
+001	色彩与影调	配色结构	单色	monochromatic	1216	832
+002	色彩与影调	配色结构	同类色	analogous	1216	832
+003	色彩与影调	配色结构	互补色	complementary	1216	832
+004	色彩与影调	配色结构	分裂互补	split complementary	1216	832
+005	色彩与影调	配色结构	三色组	triadic	1216	832
+006	色彩与影调	配色结构	四色组	tetradic	1216	832
+007	色彩与影调	配色结构	冷暖对比	warm-cool contrast	1216	832
+008	色彩与影调	配色结构	高饱和	high saturation	1216	832
+009	色彩与影调	配色结构	低饱和	desaturated	1216	832
+010	色彩与影调	配色结构	纯灰对比	chromatic-grey contrast	1216	832
+011	色彩与影调	配色结构	双色限色	duotone	1216	832
+012	色彩与影调	配色结构	黑金	black and gold	1216	832
+013	色彩与影调	影调	高调	high key	1216	832
+014	色彩与影调	影调	低调	low key	1216	832
+015	色彩与影调	影调	硬调	hard tonal	1216	832
+016	色彩与影调	影调	软调	soft tonal	1216	832
+017	色彩与影调	影调	全影调	full tonal range	1216	832
+018	色彩与影调	影调	剪影调	silhouette tonal	1216	832
+019	色彩与影调	影调	褪色调	faded tonal	1216	832
+020	色彩与影调	影调	高对比	high contrast	1216	832
+021	色彩与影调	色温与白平衡	3200K 钨丝	3200K tungsten	1216	832
+022	色彩与影调	色温与白平衡	5600K 日光	5600K daylight	1216	832
+023	色彩与影调	色温与白平衡	阴天白平衡	overcast white balance	1216	832
+024	色彩与影调	色温与白平衡	阴影蓝	shadow blue	1216	832
+025	色彩与影调	色温与白平衡	混合光	mixed lighting	1216	832
+026	色彩与影调	色温与白平衡	冷调	cool cast	1216	832
+027	色彩与影调	色温与白平衡	暖调	warm cast	1216	832
+028	色彩与影调	色温与白平衡	绿调偏移	green cast	1216	832
+029	色彩与影调	电影调色	青橙	teal and orange	1216	832
+030	色彩与影调	电影调色	漂白旁路	bleach bypass	1216	832
+031	色彩与影调	电影调色	黑白	black and white	1216	832
+032	色彩与影调	电影调色	棕褐	sepia	1216	832
+033	色彩与影调	电影调色	双色调	two-strip color	1216	832
+034	色彩与影调	电影调色	特艺三色	Technicolor	1216	832
+035	色彩与影调	电影调色	粉彩调	pastel grade	1216	832
+036	色彩与影调	电影调色	去饱和	desaturated grade	1216	832
+037	色彩与影调	电影调色	单色蓝	monochrome blue	1216	832
+038	色彩与影调	电影调色	绿调惊悚	green thriller grade	1216	832
+039	色彩与影调	电影调色	黄调怀旧	yellow nostalgia	1216	832
+040	色彩与影调	电影调色	红调压迫	red oppressive grade	1216	832
+041	色彩与影调	电影调色	紫调梦幻	purple dream grade	1216	832
+042	色彩与影调	电影调色	冷灰	cold grey grade	1216	832
+043	色彩与影调	电影调色	暖褐	warm brown grade	1216	832
+044	色彩与影调	电影调色	霓虹双色	neon duotone	1216	832
+045	色彩与影调	经典配色	蒙德里安原色	Mondrian primaries	1216	832
+046	色彩与影调	经典配色	莫兰迪灰	Morandi palette	1216	832
+047	色彩与影调	经典配色	马卡龙	macaron palette	1216	832
+048	色彩与影调	经典配色	霓虹色	neon palette	1216	832
+049	色彩与影调	经典配色	蒸汽波粉青	vaporwave pink cyan	1216	832
+050	色彩与影调	经典配色	沙漠暖	desert warm palette	1216	832
+051	色彩与影调	经典配色	森林绿	forest green palette	1216	832
+052	色彩与影调	经典配色	海洋蓝	ocean blue palette	1216	832
+053	色彩与影调	经典配色	金属银	metallic silver palette	1216	832
+054	色彩与影调	经典配色	血红黑	blood red black	1216	832
+055	色彩与影调	经典配色	奶油米	cream beige	1216	832
+056	色彩与影调	经典配色	克莱因蓝	Klein blue	1216	832
+057	色彩与影调	经典配色	爱马仕橙	Hermès orange	1216	832
+058	色彩与影调	经典配色	赛博紫	cyber purple	1216	832
+059	色彩与影调	季节与时间色	春色	spring palette	1216	832
+060	色彩与影调	季节与时间色	夏色	summer palette	1216	832
+061	色彩与影调	季节与时间色	秋色	autumn palette	1216	832
+062	色彩与影调	季节与时间色	冬色	winter palette	1216	832
+063	色彩与影调	季节与时间色	清晨色	dawn palette	1216	832
+064	色彩与影调	季节与时间色	正午色	noon palette	1216	832
+065	色彩与影调	季节与时间色	黄昏色	dusk palette	1216	832
+066	色彩与影调	季节与时间色	夜色	night palette	1216	832
+067	色彩与影调	色彩心理	权力红	power red	1216	832
+068	色彩与影调	色彩心理	危险红	danger red	1216	832
+069	色彩与影调	色彩心理	忧郁蓝	melancholy blue	1216	832
+070	色彩与影调	色彩心理	纯真白	innocent white	1216	832
+071	色彩与影调	色彩心理	死亡黑	death black	1216	832
+072	色彩与影调	色彩心理	生机绿	life green	1216	832
+073	色彩与影调	色彩心理	毒绿	toxic green	1216	832
+074	色彩与影调	色彩心理	欲望紫	desire purple	1216	832
+075	色彩与影调	色彩心理	疾病黄	sickly yellow	1216	832
+076	色彩与影调	色彩心理	神圣金	sacred gold	1216	832
+077	色彩与影调	特殊色彩处理	双色调分离	split toning	1216	832
+078	色彩与影调	特殊色彩处理	色彩溢出	color bleed	1216	832
+079	色彩与影调	特殊色彩处理	单色渐层	monochrome gradient	1216	832
+080	色彩与影调	特殊色彩处理	渐变映射	gradient map	1216	832
+081	色彩与影调	特殊色彩处理	色带	color banding	1216	832
+082	色彩与影调	特殊色彩处理	8bit 限色	8-bit limited palette	1216	832
+083	色彩与影调	特殊色彩处理	互补震动	complementary vibration	1216	832
+084	色彩与影调	特殊色彩处理	光晕染色	halation tint	1216	832
+085	色彩与影调	色彩理论	色相	hue	1216	832
+086	色彩与影调	色彩理论	明度	value	1216	832
+087	色彩与影调	色彩理论	饱和度	chroma	1216	832
+088	色彩与影调	色彩理论	色轮	colour wheel	1216	832
+089	色彩与影调	色彩理论	同时对比	simultaneous contrast	1216	832
+090	色彩与影调	色彩理论	连续对比	successive contrast	1216	832
+091	色彩与影调	色彩理论	明度对比	value contrast	1216	832
+092	色彩与影调	色彩理论	色相对比	hue contrast	1216	832
+093	色彩与影调	色彩理论	饱和对比	saturation contrast	1216	832
+094	色彩与影调	色彩理论	面积对比	area contrast	1216	832
+095	色彩与影调	色彩理论	色彩重量	colour weight	1216	832
+096	色彩与影调	色彩理论	色温感知	perceived temperature	1216	832
+097	色彩与影调	地域色彩	北欧灰蓝	Nordic grey blue	1216	832
+098	色彩与影调	地域色彩	地中海白蓝	Mediterranean white blue	1216	832
+099	色彩与影调	地域色彩	东南亚浓绿	Southeast Asian deep green	1216	832
+100	色彩与影调	地域色彩	中东土金	Middle Eastern ochre gold	1216	832
+101	色彩与影调	地域色彩	非洲高饱和	African high chroma	1216	832
+102	色彩与影调	地域色彩	拉美热烈	Latin American vivid	1216	832
+103	色彩与影调	地域色彩	东亚素雅	East Asian restrained	1216	832
+104	色彩与影调	地域色彩	南亚万花筒	South Asian kaleidoscope	1216	832
+105	色彩与影调	年代色彩	50 年代粉彩	50s pastel	1216	832
+106	色彩与影调	年代色彩	60 年代撞色	60s clashing colour	1216	832
+107	色彩与影调	年代色彩	70 年代棕橙	70s brown orange	1216	832
+108	色彩与影调	年代色彩	80 年代霓虹	80s neon	1216	832
+109	色彩与影调	年代色彩	90 年代低饱和	90s desaturated	1216	832
+110	色彩与影调	年代色彩	2000 年代金属银	2000s metallic silver	1216	832
+111	色彩与影调	年代色彩	2010 年代莫兰迪	2010s Morandi	1216	832
+112	色彩与影调	年代色彩	2020 年代暗色	2020s dark palette	1216	832
+113	色彩与影调	配色比例与模板	六三一比例	60-30-10 ratio	1216	832
+114	色彩与影调	配色比例与模板	邻色三角	analogous triad	1216	832
+115	色彩与影调	配色比例与模板	分裂互补三角	split complementary triad	1216	832
+116	色彩与影调	配色比例与模板	单色阶	monochrome ramp	1216	832
+117	色彩与影调	配色比例与模板	互补撞色	complementary clash	1216	832
+118	色彩与影调	配色比例与模板	高级灰	muted grey palette	1216	832
+119	色彩与影调	配色比例与模板	双主色对峙	dual dominant clash	1216	832
+120	色彩与影调	配色比例与模板	背景前景分离配色	figure ground separation	1216	832
+121	色彩与影调	肤色与还原	肤色分级	skin tone grading	1216	832
+122	色彩与影调	肤色与还原	暖肤色偏移	warm skin bias	1216	832
+123	色彩与影调	肤色与还原	冷肤色偏移	cool skin bias	1216	832
+124	色彩与影调	肤色与还原	暗部染色	shadow tint	1216	832
+125	色彩与影调	肤色与还原	高光染色	highlight tint	1216	832
+126	色彩与影调	肤色与还原	白平衡漂移	white balance drift	1216	832
+127	色彩与影调	肤色与还原	胶片曲线	film curve	1216	832
+128	色彩与影调	肤色与还原	肤色与环境色分离	skin separation	1216	832

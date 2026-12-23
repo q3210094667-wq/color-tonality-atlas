@@ -1,0 +1,1282 @@
+[
+ {
+  "no": "001",
+  "theme": "单色",
+  "grp": "配色结构",
+  "film_cn": "罪恶之城",
+  "film_en": "Sin City",
+  "year": "2005",
+  "query": "罪恶之城 Sin City 单色 电影 画面 剧照",
+  "done": true
+ },
+ {
+  "no": "002",
+  "theme": "同类色",
+  "grp": "配色结构",
+  "film_cn": "天使爱美丽",
+  "film_en": "Le Fabuleux Destin d’Amélie Poulain",
+  "year": "2001",
+  "query": "天使爱美丽 Le Fabuleux Destin d’Amélie Poulain 同类色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "003",
+  "theme": "互补色",
+  "grp": "配色结构",
+  "film_cn": "坠入",
+  "film_en": "The Fall",
+  "year": "2006",
+  "query": "坠入 The Fall 互补色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "004",
+  "theme": "分裂互补",
+  "grp": "配色结构",
+  "film_cn": "爱乐之城",
+  "film_en": "La La Land",
+  "year": "2016",
+  "query": "爱乐之城 La La Land 分裂互补 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "005",
+  "theme": "三色组",
+  "grp": "配色结构",
+  "film_cn": "布达佩斯大饭店",
+  "film_en": "The Grand Budapest Hotel",
+  "year": "2014",
+  "query": "布达佩斯大饭店 The Grand Budapest Hotel 三色组 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "006",
+  "theme": "四色组",
+  "grp": "配色结构",
+  "film_cn": "蜘蛛侠：平行宇宙",
+  "film_en": "Spider-Man: Into the Spider-Verse",
+  "year": "2018",
+  "query": "蜘蛛侠：平行宇宙 Spider-Man: Into the Spider-Verse 四色组 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "007",
+  "theme": "冷暖对比",
+  "grp": "配色结构",
+  "film_cn": "重庆森林",
+  "film_en": "Chungking Express",
+  "year": "1994",
+  "query": "重庆森林 Chungking Express 冷暖对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "008",
+  "theme": "高饱和",
+  "grp": "配色结构",
+  "film_cn": "少年派的奇幻漂流",
+  "film_en": "Life of Pi",
+  "year": "2012",
+  "query": "少年派的奇幻漂流 Life of Pi 高饱和 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "009",
+  "theme": "低饱和",
+  "grp": "配色结构",
+  "film_cn": "海边的曼彻斯特",
+  "film_en": "Manchester by the Sea",
+  "year": "2016",
+  "query": "海边的曼彻斯特 Manchester by the Sea 低饱和 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "010",
+  "theme": "纯灰对比",
+  "grp": "配色结构",
+  "film_cn": "辛德勒的名单",
+  "film_en": "Schindler’s List",
+  "year": "1993",
+  "query": "辛德勒的名单 Schindler’s List 纯灰对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "011",
+  "theme": "双色限色",
+  "grp": "配色结构",
+  "film_cn": "疯狂的麦克斯：狂暴之路",
+  "film_en": "Mad Max: Fury Road",
+  "year": "2015",
+  "query": "疯狂的麦克斯：狂暴之路 Mad Max: Fury Road 双色限色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "012",
+  "theme": "黑金",
+  "grp": "配色结构",
+  "film_cn": "007：大破天幕杀机",
+  "film_en": "Skyfall",
+  "year": "2012",
+  "query": "007：大破天幕杀机 Skyfall 黑金 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "013",
+  "theme": "高调",
+  "grp": "影调",
+  "film_cn": "白日梦想家",
+  "film_en": "The Secret Life of Walter Mitty",
+  "year": "2013",
+  "query": "白日梦想家 The Secret Life of Walter Mitty 高调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "014",
+  "theme": "低调",
+  "grp": "影调",
+  "film_cn": "七宗罪",
+  "film_en": "Se7en",
+  "year": "1995",
+  "query": "七宗罪 Se7en 低调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "015",
+  "theme": "硬调",
+  "grp": "影调",
+  "film_cn": "教父",
+  "film_en": "The Godfather",
+  "year": "1972",
+  "query": "教父 The Godfather 硬调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "016",
+  "theme": "软调",
+  "grp": "影调",
+  "film_cn": "花样年华",
+  "film_en": "In the Mood for Love",
+  "year": "2000",
+  "query": "花样年华 In the Mood for Love 软调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "017",
+  "theme": "全影调",
+  "grp": "影调",
+  "film_cn": "生命之树",
+  "film_en": "The Tree of Life",
+  "year": "2011",
+  "query": "生命之树 The Tree of Life 全影调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "018",
+  "theme": "剪影调",
+  "grp": "影调",
+  "film_cn": "银翼杀手",
+  "film_en": "Blade Runner",
+  "year": "1982",
+  "query": "银翼杀手 Blade Runner 剪影调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "019",
+  "theme": "褪色调",
+  "grp": "影调",
+  "film_cn": "路边野餐",
+  "film_en": "Kaili Blues",
+  "year": "2015",
+  "query": "路边野餐 Kaili Blues 褪色调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "020",
+  "theme": "高对比",
+  "grp": "影调",
+  "film_cn": "斯巴达300勇士",
+  "film_en": "300",
+  "year": "2006",
+  "query": "斯巴达300勇士 300 高对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "021",
+  "theme": "3200K 钨丝",
+  "grp": "色温与白平衡",
+  "film_cn": "迷失东京",
+  "film_en": "Lost in Translation",
+  "year": "2003",
+  "query": "迷失东京 Lost in Translation 3200K 钨丝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "022",
+  "theme": "5600K 日光",
+  "grp": "色温与白平衡",
+  "film_cn": "天堂之日",
+  "film_en": "Days of Heaven",
+  "year": "1978",
+  "query": "天堂之日 Days of Heaven 5600K 日光 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "023",
+  "theme": "阴天白平衡",
+  "grp": "色温与白平衡",
+  "film_cn": "刺客聂隐娘",
+  "film_en": "The Assassin",
+  "year": "2015",
+  "query": "刺客聂隐娘 The Assassin 阴天白平衡 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "024",
+  "theme": "阴影蓝",
+  "grp": "色温与白平衡",
+  "film_cn": "月光男孩",
+  "film_en": "Moonlight",
+  "year": "2016",
+  "query": "月光男孩 Moonlight 阴影蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "025",
+  "theme": "混合光",
+  "grp": "色温与白平衡",
+  "film_cn": "堕落天使",
+  "film_en": "Fallen Angels",
+  "year": "1995",
+  "query": "堕落天使 Fallen Angels 混合光 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "026",
+  "theme": "冷调",
+  "grp": "色温与白平衡",
+  "film_cn": "机械姬",
+  "film_en": "Ex Machina",
+  "year": "2014",
+  "query": "机械姬 Ex Machina 冷调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "027",
+  "theme": "暖调",
+  "grp": "色温与白平衡",
+  "film_cn": "天堂电影院",
+  "film_en": "Nuovo Cinema Paradiso",
+  "year": "1988",
+  "query": "天堂电影院 Nuovo Cinema Paradiso 暖调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "028",
+  "theme": "绿调偏移",
+  "grp": "色温与白平衡",
+  "film_cn": "黑客帝国",
+  "film_en": "The Matrix",
+  "year": "1999",
+  "query": "黑客帝国 The Matrix 绿调偏移 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "029",
+  "theme": "青橙",
+  "grp": "电影调色",
+  "film_cn": "银翼杀手2049",
+  "film_en": "Blade Runner 2049",
+  "year": "2017",
+  "query": "银翼杀手2049 Blade Runner 2049 青橙 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "030",
+  "theme": "漂白旁路",
+  "grp": "电影调色",
+  "film_cn": "拯救大兵瑞恩",
+  "film_en": "Saving Private Ryan",
+  "year": "1998",
+  "query": "拯救大兵瑞恩 Saving Private Ryan 漂白旁路 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "031",
+  "theme": "黑白",
+  "grp": "电影调色",
+  "film_cn": "修女艾达",
+  "film_en": "Ida",
+  "year": "2013",
+  "query": "修女艾达 Ida 黑白 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "032",
+  "theme": "棕褐",
+  "grp": "电影调色",
+  "film_cn": "末代皇帝",
+  "film_en": "The Last Emperor",
+  "year": "1987",
+  "query": "末代皇帝 The Last Emperor 棕褐 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "033",
+  "theme": "双色调",
+  "grp": "电影调色",
+  "film_cn": "美国往事",
+  "film_en": "Once Upon a Time in America",
+  "year": "1984",
+  "query": "美国往事 Once Upon a Time in America 双色调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "034",
+  "theme": "特艺三色",
+  "grp": "电影调色",
+  "film_cn": "雨中曲",
+  "film_en": "Singin’ in the Rain",
+  "year": "1952",
+  "query": "雨中曲 Singin’ in the Rain 特艺三色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "035",
+  "theme": "粉彩调",
+  "grp": "电影调色",
+  "film_cn": "芭比",
+  "film_en": "Barbie",
+  "year": "2023",
+  "query": "芭比 Barbie 粉彩调 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "036",
+  "theme": "去饱和",
+  "grp": "电影调色",
+  "film_cn": "人类之子",
+  "film_en": "Children of Men",
+  "year": "2006",
+  "query": "人类之子 Children of Men 去饱和 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "037",
+  "theme": "单色蓝",
+  "grp": "电影调色",
+  "film_cn": "蓝",
+  "film_en": "Three Colours: Blue",
+  "year": "1993",
+  "query": "蓝 Three Colours: Blue 单色蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "038",
+  "theme": "绿调惊悚",
+  "grp": "电影调色",
+  "film_cn": "龙纹身的女孩",
+  "film_en": "The Girl with the Dragon Tattoo",
+  "year": "2011",
+  "query": "龙纹身的女孩 The Girl with the Dragon Tattoo 绿调惊悚 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "039",
+  "theme": "黄调怀旧",
+  "grp": "电影调色",
+  "film_cn": "阳光灿烂的日子",
+  "film_en": "In the Heat of the Sun",
+  "year": "1994",
+  "query": "阳光灿烂的日子 In the Heat of the Sun 黄调怀旧 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "040",
+  "theme": "红调压迫",
+  "grp": "电影调色",
+  "film_cn": "阴风阵阵",
+  "film_en": "Suspiria",
+  "year": "1977",
+  "query": "阴风阵阵 Suspiria 红调压迫 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "041",
+  "theme": "紫调梦幻",
+  "grp": "电影调色",
+  "film_cn": "穆赫兰道",
+  "film_en": "Mulholland Drive",
+  "year": "2001",
+  "query": "穆赫兰道 Mulholland Drive 紫调梦幻 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "042",
+  "theme": "冷灰",
+  "grp": "电影调色",
+  "film_cn": "锅匠，裁缝，士兵，间谍",
+  "film_en": "Tinker Tailor Soldier Spy",
+  "year": "2011",
+  "query": "锅匠，裁缝，士兵，间谍 Tinker Tailor Soldier Spy 冷灰 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "043",
+  "theme": "暖褐",
+  "grp": "电影调色",
+  "film_cn": "一代宗师",
+  "film_en": "The Grandmaster",
+  "year": "2013",
+  "query": "一代宗师 The Grandmaster 暖褐 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "044",
+  "theme": "霓虹双色",
+  "grp": "电影调色",
+  "film_cn": "霓虹恶魔",
+  "film_en": "The Neon Demon",
+  "year": "2016",
+  "query": "霓虹恶魔 The Neon Demon 霓虹双色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "045",
+  "theme": "蒙德里安原色",
+  "grp": "经典配色",
+  "film_cn": "玩乐时间",
+  "film_en": "Playtime",
+  "year": "1967",
+  "query": "玩乐时间 Playtime 蒙德里安原色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "046",
+  "theme": "莫兰迪灰",
+  "grp": "经典配色",
+  "film_cn": "燃烧女子的肖像",
+  "film_en": "Portrait of a Lady on Fire",
+  "year": "2019",
+  "query": "燃烧女子的肖像 Portrait of a Lady on Fire 莫兰迪灰 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "047",
+  "theme": "马卡龙",
+  "grp": "经典配色",
+  "film_cn": "月升王国",
+  "film_en": "Moonrise Kingdom",
+  "year": "2012",
+  "query": "月升王国 Moonrise Kingdom 马卡龙 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "048",
+  "theme": "霓虹色",
+  "grp": "经典配色",
+  "film_cn": "攻壳机动队",
+  "film_en": "Ghost in the Shell",
+  "year": "1995",
+  "query": "攻壳机动队 Ghost in the Shell 霓虹色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "049",
+  "theme": "蒸汽波粉青",
+  "grp": "经典配色",
+  "film_cn": "春假",
+  "film_en": "Spring Breakers",
+  "year": "2012",
+  "query": "春假 Spring Breakers 蒸汽波粉青 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "050",
+  "theme": "沙漠暖",
+  "grp": "经典配色",
+  "film_cn": "阿拉伯的劳伦斯",
+  "film_en": "Lawrence of Arabia",
+  "year": "1962",
+  "query": "阿拉伯的劳伦斯 Lawrence of Arabia 沙漠暖 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "051",
+  "theme": "森林绿",
+  "grp": "经典配色",
+  "film_cn": "魔戒：护戒使者",
+  "film_en": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": "2001",
+  "query": "魔戒：护戒使者 The Lord of the Rings: The Fellowship of the Ring 森林绿 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "052",
+  "theme": "海洋蓝",
+  "grp": "经典配色",
+  "film_cn": "碧海蓝天",
+  "film_en": "Le Grand Bleu",
+  "year": "1988",
+  "query": "碧海蓝天 Le Grand Bleu 海洋蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "053",
+  "theme": "金属银",
+  "grp": "经典配色",
+  "film_cn": "终结者2",
+  "film_en": "Terminator 2: Judgment Day",
+  "year": "1991",
+  "query": "终结者2 Terminator 2: Judgment Day 金属银 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "054",
+  "theme": "血红黑",
+  "grp": "经典配色",
+  "film_cn": "杀死比尔",
+  "film_en": "Kill Bill: Vol. 1",
+  "year": "2003",
+  "query": "杀死比尔 Kill Bill: Vol. 1 血红黑 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "055",
+  "theme": "奶油米",
+  "grp": "经典配色",
+  "film_cn": "请以你的名字呼唤我",
+  "film_en": "Call Me by Your Name",
+  "year": "2017",
+  "query": "请以你的名字呼唤我 Call Me by Your Name 奶油米 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "056",
+  "theme": "克莱因蓝",
+  "grp": "经典配色",
+  "film_cn": "阿黛尔的生活",
+  "film_en": "Blue Is the Warmest Colour",
+  "year": "2013",
+  "query": "阿黛尔的生活 Blue Is the Warmest Colour 克莱因蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "057",
+  "theme": "爱马仕橙",
+  "grp": "经典配色",
+  "film_cn": "阳光小美女",
+  "film_en": "Little Miss Sunshine",
+  "year": "2006",
+  "query": "阳光小美女 Little Miss Sunshine 爱马仕橙 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "058",
+  "theme": "赛博紫",
+  "grp": "经典配色",
+  "film_cn": "第五元素",
+  "film_en": "The Fifth Element",
+  "year": "1997",
+  "query": "第五元素 The Fifth Element 赛博紫 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "059",
+  "theme": "春色",
+  "grp": "季节与时间色",
+  "film_cn": "四月物语",
+  "film_en": "April Story",
+  "year": "1998",
+  "query": "四月物语 April Story 春色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "060",
+  "theme": "夏色",
+  "grp": "季节与时间色",
+  "film_cn": "菊次郎的夏天",
+  "film_en": "Kikujiro",
+  "year": "1999",
+  "query": "菊次郎的夏天 Kikujiro 夏色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "061",
+  "theme": "秋色",
+  "grp": "季节与时间色",
+  "film_cn": "燃情岁月",
+  "film_en": "Legends of the Fall",
+  "year": "1994",
+  "query": "燃情岁月 Legends of the Fall 秋色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "062",
+  "theme": "冬色",
+  "grp": "季节与时间色",
+  "film_cn": "荒野猎人",
+  "film_en": "The Revenant",
+  "year": "2015",
+  "query": "荒野猎人 The Revenant 冬色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "063",
+  "theme": "清晨色",
+  "grp": "季节与时间色",
+  "film_cn": "你的名字",
+  "film_en": "Your Name.",
+  "year": "2016",
+  "query": "你的名字 Your Name. 清晨色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "064",
+  "theme": "正午色",
+  "grp": "季节与时间色",
+  "film_cn": "正午",
+  "film_en": "High Noon",
+  "year": "1952",
+  "query": "正午 High Noon 正午色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "065",
+  "theme": "黄昏色",
+  "grp": "季节与时间色",
+  "film_cn": "爱在日落黄昏时",
+  "film_en": "Before Sunset",
+  "year": "2004",
+  "query": "爱在日落黄昏时 Before Sunset 黄昏色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "066",
+  "theme": "夜色",
+  "grp": "季节与时间色",
+  "film_cn": "出租车司机",
+  "film_en": "Taxi Driver",
+  "year": "1976",
+  "query": "出租车司机 Taxi Driver 夜色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "067",
+  "theme": "权力红",
+  "grp": "色彩心理",
+  "film_cn": "大红灯笼高高挂",
+  "film_en": "Raise the Red Lantern",
+  "year": "1991",
+  "query": "大红灯笼高高挂 Raise the Red Lantern 权力红 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "068",
+  "theme": "危险红",
+  "grp": "色彩心理",
+  "film_cn": "闪灵",
+  "film_en": "The Shining",
+  "year": "1980",
+  "query": "闪灵 The Shining 危险红 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "069",
+  "theme": "忧郁蓝",
+  "grp": "色彩心理",
+  "film_cn": "海上钢琴师",
+  "film_en": "The Legend of 1900",
+  "year": "1998",
+  "query": "海上钢琴师 The Legend of 1900 忧郁蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "070",
+  "theme": "纯真白",
+  "grp": "色彩心理",
+  "film_cn": "情书",
+  "film_en": "Love Letter",
+  "year": "1995",
+  "query": "情书 Love Letter 纯真白 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "071",
+  "theme": "死亡黑",
+  "grp": "色彩心理",
+  "film_cn": "第七封印",
+  "film_en": "The Seventh Seal",
+  "year": "1957",
+  "query": "第七封印 The Seventh Seal 死亡黑 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "072",
+  "theme": "生机绿",
+  "grp": "色彩心理",
+  "film_cn": "阿凡达",
+  "film_en": "Avatar",
+  "year": "2009",
+  "query": "阿凡达 Avatar 生机绿 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "073",
+  "theme": "毒绿",
+  "grp": "色彩心理",
+  "film_cn": "异形",
+  "film_en": "Alien",
+  "year": "1979",
+  "query": "异形 Alien 毒绿 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "074",
+  "theme": "欲望紫",
+  "grp": "色彩心理",
+  "film_cn": "大开眼戒",
+  "film_en": "Eyes Wide Shut",
+  "year": "1999",
+  "query": "大开眼戒 Eyes Wide Shut 欲望紫 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "075",
+  "theme": "疾病黄",
+  "grp": "色彩心理",
+  "film_cn": "十二猴子",
+  "film_en": "Twelve Monkeys",
+  "year": "1995",
+  "query": "十二猴子 Twelve Monkeys 疾病黄 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "076",
+  "theme": "神圣金",
+  "grp": "色彩心理",
+  "film_cn": "宾虚",
+  "film_en": "Ben-Hur",
+  "year": "1959",
+  "query": "宾虚 Ben-Hur 神圣金 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "077",
+  "theme": "双色调分离",
+  "grp": "特殊色彩处理",
+  "film_cn": "社交网络",
+  "film_en": "The Social Network",
+  "year": "2010",
+  "query": "社交网络 The Social Network 双色调分离 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "078",
+  "theme": "色彩溢出",
+  "grp": "特殊色彩处理",
+  "film_cn": "天生杀人狂",
+  "film_en": "Natural Born Killers",
+  "year": "1994",
+  "query": "天生杀人狂 Natural Born Killers 色彩溢出 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "079",
+  "theme": "单色渐层",
+  "grp": "特殊色彩处理",
+  "film_cn": "2001太空漫游",
+  "film_en": "2001: A Space Odyssey",
+  "year": "1968",
+  "query": "2001太空漫游 2001: A Space Odyssey 单色渐层 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "080",
+  "theme": "渐变映射",
+  "grp": "特殊色彩处理",
+  "film_cn": "创：战纪",
+  "film_en": "Tron: Legacy",
+  "year": "2010",
+  "query": "创：战纪 Tron: Legacy 渐变映射 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "081",
+  "theme": "色带",
+  "grp": "特殊色彩处理",
+  "film_cn": "无敌破坏王",
+  "film_en": "Wreck-It Ralph",
+  "year": "2012",
+  "query": "无敌破坏王 Wreck-It Ralph 色带 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "082",
+  "theme": "8bit 限色",
+  "grp": "特殊色彩处理",
+  "film_cn": "乐高大电影",
+  "film_en": "The Lego Movie",
+  "year": "2014",
+  "query": "乐高大电影 The Lego Movie 8bit 限色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "083",
+  "theme": "互补震动",
+  "grp": "特殊色彩处理",
+  "film_cn": "红磨坊",
+  "film_en": "Moulin Rouge!",
+  "year": "2001",
+  "query": "红磨坊 Moulin Rouge! 互补震动 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "084",
+  "theme": "光晕染色",
+  "grp": "特殊色彩处理",
+  "film_cn": "春光乍泄",
+  "film_en": "Happy Together",
+  "year": "1997",
+  "query": "春光乍泄 Happy Together 光晕染色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "085",
+  "theme": "色相",
+  "grp": "色彩理论",
+  "film_cn": "英雄",
+  "film_en": "Hero",
+  "year": "2002",
+  "query": "英雄 Hero 色相 电影 画面 剧照",
+  "done": true
+ },
+ {
+  "no": "086",
+  "theme": "明度",
+  "grp": "色彩理论",
+  "film_cn": "曼哈顿",
+  "film_en": "Manhattan",
+  "year": "1979",
+  "query": "曼哈顿 Manhattan 明度 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "087",
+  "theme": "饱和度",
+  "grp": "色彩理论",
+  "film_cn": "狂人皮埃罗",
+  "film_en": "Pierrot le Fou",
+  "year": "1965",
+  "query": "狂人皮埃罗 Pierrot le Fou 饱和度 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "088",
+  "theme": "色轮",
+  "grp": "色彩理论",
+  "film_cn": "幻想曲",
+  "film_en": "Fantasia",
+  "year": "1940",
+  "query": "幻想曲 Fantasia 色轮 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "089",
+  "theme": "同时对比",
+  "grp": "色彩理论",
+  "film_cn": "黑天鹅",
+  "film_en": "Black Swan",
+  "year": "2010",
+  "query": "黑天鹅 Black Swan 同时对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "090",
+  "theme": "连续对比",
+  "grp": "色彩理论",
+  "film_cn": "红色沙漠",
+  "film_en": "Red Desert",
+  "year": "1964",
+  "query": "红色沙漠 Red Desert 连续对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "091",
+  "theme": "明度对比",
+  "grp": "色彩理论",
+  "film_cn": "缺席的人",
+  "film_en": "The Man Who Wasn’t There",
+  "year": "2001",
+  "query": "缺席的人 The Man Who Wasn’t There 明度对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "092",
+  "theme": "色相对比",
+  "grp": "色彩理论",
+  "film_cn": "菊豆",
+  "film_en": "Ju Dou",
+  "year": "1990",
+  "query": "菊豆 Ju Dou 色相对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "093",
+  "theme": "饱和对比",
+  "grp": "色彩理论",
+  "film_cn": "罗拉快跑",
+  "film_en": "Run Lola Run",
+  "year": "1998",
+  "query": "罗拉快跑 Run Lola Run 饱和对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "094",
+  "theme": "面积对比",
+  "grp": "色彩理论",
+  "film_cn": "她",
+  "film_en": "Her",
+  "year": "2013",
+  "query": "她 Her 面积对比 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "095",
+  "theme": "色彩重量",
+  "grp": "色彩理论",
+  "film_cn": "现代启示录",
+  "film_en": "Apocalypse Now",
+  "year": "1979",
+  "query": "现代启示录 Apocalypse Now 色彩重量 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "096",
+  "theme": "色温感知",
+  "grp": "色彩理论",
+  "film_cn": "冰血暴",
+  "film_en": "Fargo",
+  "year": "1996",
+  "query": "冰血暴 Fargo 色温感知 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "097",
+  "theme": "北欧灰蓝",
+  "grp": "地域色彩",
+  "film_cn": "寒枝雀静",
+  "film_en": "A Pigeon Sat on a Branch Reflecting on Existence",
+  "year": "2014",
+  "query": "寒枝雀静 A Pigeon Sat on a Branch Reflecting on Existence 北欧灰蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "098",
+  "theme": "地中海白蓝",
+  "grp": "地域色彩",
+  "film_cn": "西西里的美丽传说",
+  "film_en": "Malèna",
+  "year": "2000",
+  "query": "西西里的美丽传说 Malèna 地中海白蓝 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "099",
+  "theme": "东南亚浓绿",
+  "grp": "地域色彩",
+  "film_cn": "热带雨",
+  "film_en": "Wet Season",
+  "year": "2019",
+  "query": "热带雨 Wet Season 东南亚浓绿 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "100",
+  "theme": "中东土金",
+  "grp": "地域色彩",
+  "film_cn": "一次别离",
+  "film_en": "A Separation",
+  "year": "2011",
+  "query": "一次别离 A Separation 中东土金 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "101",
+  "theme": "非洲高饱和",
+  "grp": "地域色彩",
+  "film_cn": "黑豹",
+  "film_en": "Black Panther",
+  "year": "2018",
+  "query": "黑豹 Black Panther 非洲高饱和 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "102",
+  "theme": "拉美热烈",
+  "grp": "地域色彩",
+  "film_cn": "上帝之城",
+  "film_en": "City of God",
+  "year": "2002",
+  "query": "上帝之城 City of God 拉美热烈 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "103",
+  "theme": "东亚素雅",
+  "grp": "地域色彩",
+  "film_cn": "一一",
+  "film_en": "Yi Yi",
+  "year": "2000",
+  "query": "一一 Yi Yi 东亚素雅 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "104",
+  "theme": "南亚万花筒",
+  "grp": "地域色彩",
+  "film_cn": "贫民窟的百万富翁",
+  "film_en": "Slumdog Millionaire",
+  "year": "2008",
+  "query": "贫民窟的百万富翁 Slumdog Millionaire 南亚万花筒 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "105",
+  "theme": "50 年代粉彩",
+  "grp": "年代色彩",
+  "film_cn": "捉贼记",
+  "film_en": "To Catch a Thief",
+  "year": "1955",
+  "query": "捉贼记 To Catch a Thief 50 年代粉彩 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "106",
+  "theme": "60 年代撞色",
+  "grp": "年代色彩",
+  "film_cn": "放大",
+  "film_en": "Blow-Up",
+  "year": "1966",
+  "query": "放大 Blow-Up 60 年代撞色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "107",
+  "theme": "70 年代棕橙",
+  "grp": "年代色彩",
+  "film_cn": "唐人街",
+  "film_en": "Chinatown",
+  "year": "1974",
+  "query": "唐人街 Chinatown 70 年代棕橙 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "108",
+  "theme": "80 年代霓虹",
+  "grp": "年代色彩",
+  "film_cn": "疤面煞星",
+  "film_en": "Scarface",
+  "year": "1983",
+  "query": "疤面煞星 Scarface 80 年代霓虹 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "109",
+  "theme": "90 年代低饱和",
+  "grp": "年代色彩",
+  "film_cn": "搏击俱乐部",
+  "film_en": "Fight Club",
+  "year": "1999",
+  "query": "搏击俱乐部 Fight Club 90 年代低饱和 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "110",
+  "theme": "2000 年代金属银",
+  "grp": "年代色彩",
+  "film_cn": "少数派报告",
+  "film_en": "Minority Report",
+  "year": "2002",
+  "query": "少数派报告 Minority Report 2000 年代金属银 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "111",
+  "theme": "2010 年代莫兰迪",
+  "grp": "年代色彩",
+  "film_cn": "布鲁克林",
+  "film_en": "Brooklyn",
+  "year": "2015",
+  "query": "布鲁克林 Brooklyn 2010 年代莫兰迪 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "112",
+  "theme": "2020 年代暗色",
+  "grp": "年代色彩",
+  "film_cn": "新蝙蝠侠",
+  "film_en": "The Batman",
+  "year": "2022",
+  "query": "新蝙蝠侠 The Batman 2020 年代暗色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "113",
+  "theme": "六三一比例",
+  "grp": "配色比例与模板",
+  "film_cn": "肖申克的救赎",
+  "film_en": "The Shawshank Redemption",
+  "year": "1994",
+  "query": "肖申克的救赎 The Shawshank Redemption 六三一比例 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "114",
+  "theme": "邻色三角",
+  "grp": "配色比例与模板",
+  "film_cn": "海上花",
+  "film_en": "Flowers of Shanghai",
+  "year": "1998",
+  "query": "海上花 Flowers of Shanghai 邻色三角 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "115",
+  "theme": "分裂互补三角",
+  "grp": "配色比例与模板",
+  "film_cn": "血色将至",
+  "film_en": "There Will Be Blood",
+  "year": "2007",
+  "query": "血色将至 There Will Be Blood 分裂互补三角 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "116",
+  "theme": "单色阶",
+  "grp": "配色比例与模板",
+  "film_cn": "宠儿",
+  "film_en": "The Favourite",
+  "year": "2018",
+  "query": "宠儿 The Favourite 单色阶 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "117",
+  "theme": "互补撞色",
+  "grp": "配色比例与模板",
+  "film_cn": "阴风阵阵",
+  "film_en": "Suspiria",
+  "year": "2018",
+  "query": "阴风阵阵 Suspiria 互补撞色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "118",
+  "theme": "高级灰",
+  "grp": "配色比例与模板",
+  "film_cn": "卡罗尔",
+  "film_en": "Carol",
+  "year": "2015",
+  "query": "卡罗尔 Carol 高级灰 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "119",
+  "theme": "双主色对峙",
+  "grp": "配色比例与模板",
+  "film_cn": "边境杀手",
+  "film_en": "Sicario",
+  "year": "2015",
+  "query": "边境杀手 Sicario 双主色对峙 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "120",
+  "theme": "背景前景分离配色",
+  "grp": "配色比例与模板",
+  "film_cn": "色，戒",
+  "film_en": "Lust, Caution",
+  "year": "2007",
+  "query": "色，戒 Lust, Caution 背景前景分离配色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "121",
+  "theme": "肤色分级",
+  "grp": "肤色与还原",
+  "film_cn": "别告诉她",
+  "film_en": "The Farewell",
+  "year": "2019",
+  "query": "别告诉她 The Farewell 肤色分级 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "122",
+  "theme": "暖肤色偏移",
+  "grp": "肤色与还原",
+  "film_cn": "爱在黎明破晓前",
+  "film_en": "Before Sunrise",
+  "year": "1995",
+  "query": "爱在黎明破晓前 Before Sunrise 暖肤色偏移 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "123",
+  "theme": "冷肤色偏移",
+  "grp": "肤色与还原",
+  "film_cn": "小丑",
+  "film_en": "Joker",
+  "year": "2019",
+  "query": "小丑 Joker 冷肤色偏移 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "124",
+  "theme": "暗部染色",
+  "grp": "肤色与还原",
+  "film_cn": "夜行者",
+  "film_en": "Nightcrawler",
+  "year": "2014",
+  "query": "夜行者 Nightcrawler 暗部染色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "125",
+  "theme": "高光染色",
+  "grp": "肤色与还原",
+  "film_cn": "巴里·林登",
+  "film_en": "Barry Lyndon",
+  "year": "1975",
+  "query": "巴里·林登 Barry Lyndon 高光染色 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "126",
+  "theme": "白平衡漂移",
+  "grp": "肤色与还原",
+  "film_cn": "地球最后的夜晚",
+  "film_en": "Long Day’s Journey into Night",
+  "year": "2018",
+  "query": "地球最后的夜晚 Long Day’s Journey into Night 白平衡漂移 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "127",
+  "theme": "胶片曲线",
+  "grp": "肤色与还原",
+  "film_cn": "老无所依",
+  "film_en": "No Country for Old Men",
+  "year": "2007",
+  "query": "老无所依 No Country for Old Men 胶片曲线 电影 画面 剧照",
+  "done": false
+ },
+ {
+  "no": "128",
+  "theme": "肤色与环境色分离",
+  "grp": "肤色与还原",
+  "film_cn": "绿皮书",
+  "film_en": "Green Book",
+  "year": "2018",
+  "query": "绿皮书 Green Book 肤色与环境色分离 电影 画面 剧照",
+  "done": false
+ }
+]

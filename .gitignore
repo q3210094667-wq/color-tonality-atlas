@@ -1,0 +1,10 @@
+# 成品与构建中间物不入库，见 Releases
+build/
+out/
+*.docx
+*.pdf
+*.epub
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
